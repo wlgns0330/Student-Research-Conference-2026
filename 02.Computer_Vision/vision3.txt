@@ -1,0 +1,3 @@
+nohup: ignoring input
+Number of photos is 257
+Created eqs in 0.011127233505249023
